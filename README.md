@@ -1,7 +1,7 @@
 # Author
-Nama    : Noor Rizka Azizah
-NPM     : 2310010330
-Kelas   : 5E Teknik Informatika Reguler Pagi Banjarbaru
+- Nama    : Noor Rizka Azizah
+- NPM     : 2310010330
+- Kelas   : 5E Teknik Informatika Reguler Pagi Banjarbaru
 
 # Aplikasi Villa Manager
 Mata Kuliah: Pemrograman Visual 3
@@ -32,7 +32,11 @@ pembayaran, catering, dan member.
 
 ## Cara Menjalankan
 1. Install dependency:
+```bash
 pip install pyside6
+```
 
 2. Jalankan aplikasi:
+```bash
 python main.py
+```
