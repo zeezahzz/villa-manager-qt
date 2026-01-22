@@ -1,7 +1,7 @@
 # Author
 Nama    : Noor Rizka Azizah
 NPM     : 2310010330
-Kelas   : 5E Teknik INformatika Reguler Pagi Banjarbaru
+Kelas   : 5E Teknik Informatika Reguler Pagi Banjarbaru
 
 # Aplikasi Villa Manager
 Mata Kuliah: Pemrograman Visual 3
